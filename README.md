@@ -96,8 +96,8 @@ cargo all
 ### Submitting solutions
 
 ```sh
-# example: `cargo solve --submit 01`
-cargo solve --submit <day>
+# example: `cargo solve 01 --submit 1`
+cargo solve <day> --submit <part>
 ```
 
 ### Benchmark your solutions
